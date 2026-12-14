@@ -3,8 +3,8 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Würth WA-SMSI SMD steel spacer, M3, series 97740xx243R")
-	(tags "Wurth spacer standoff M3")
+	(descr "Würth WA-SMSI SMD steel spacer, M2 internal thread, series 97740xx243R (xx = height: 03 = 3 mm, 05 = 5 mm)")
+	(tags "Wurth spacer standoff M2")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
 		(unlocked yes)

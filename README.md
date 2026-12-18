@@ -6,7 +6,7 @@
 the Moduline M2, the Moduline L5 and their modules.**
 
 ![KiCad 10](https://img.shields.io/badge/KiCad-10-314CB0?logo=kicad&logoColor=white)
-![Symbols](https://img.shields.io/badge/symbols-334-2E7D32)
+![Symbols](https://img.shields.io/badge/symbols-335-2E7D32)
 ![Footprints](https://img.shields.io/badge/footprints-332-2E7D32)
 ![3D models](https://img.shields.io/badge/3D%20models-281-2E7D32)
 ![Datasheets](https://img.shields.io/badge/datasheets-linked-0A7EA4)
@@ -168,7 +168,7 @@ KiCost needs some help with KiCad projects, so the script prepares the BOM first
 
 | Folder | Contents | Path variable |
 |---|---|---|
-| [`symbols/`](symbols) | 16 symbol libraries `GO_<category>`, 334 symbols | `GOCONTROLL_SYMBOL_DIR` |
+| [`symbols/`](symbols) | 16 symbol libraries `GO_<category>`, 335 symbols | `GOCONTROLL_SYMBOL_DIR` |
 | [`footprints/`](footprints) | Footprint library `GOcontroll.pretty`, 332 footprints | `GOCONTROLL_FOOTPRINT_DIR` |
 | [`3dmodels/`](3dmodels) | STEP / WRL models used by the footprints | `GOCONTROLL_3DMODEL_DIR` |
 | [`design_blocks/`](design_blocks) | Design block library `GOcontroll.kicad_blocks` | `GOCONTROLL_DESIGN_BLOCK_DIR` |
@@ -204,7 +204,7 @@ KiCost needs some help with KiCad projects, so the script prepares the BOM first
 | `GO_Resistors` | 69 | Resistors and resistor networks |
 | `GO_Sensors` | 7 | IMU, temperature sensor, current monitors, ADCs |
 | `GO_Transformers` | 44 | Transformers |
-| `GO_Transistors` | 6 | MOSFETs and bipolar transistors |
+| `GO_Transistors` | 7 | MOSFETs and bipolar transistors |
 
 All footprints live in the single `GOcontroll` footprint library.
 

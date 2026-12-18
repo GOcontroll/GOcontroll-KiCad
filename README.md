@@ -6,9 +6,9 @@
 the Moduline M2, the Moduline L5 and their modules.**
 
 ![KiCad 10](https://img.shields.io/badge/KiCad-10-314CB0?logo=kicad&logoColor=white)
-![Symbols](https://img.shields.io/badge/symbols-326-2E7D32)
-![Footprints](https://img.shields.io/badge/footprints-330-2E7D32)
-![3D models](https://img.shields.io/badge/3D%20models-280-2E7D32)
+![Symbols](https://img.shields.io/badge/symbols-334-2E7D32)
+![Footprints](https://img.shields.io/badge/footprints-332-2E7D32)
+![3D models](https://img.shields.io/badge/3D%20models-281-2E7D32)
 ![Datasheets](https://img.shields.io/badge/datasheets-linked-0A7EA4)
 ![KiCost](https://img.shields.io/badge/BOM%20pricing-KiCost-0A7EA4)
 ![KLC](https://img.shields.io/badge/KLC-checked-0A7EA4)
@@ -28,9 +28,9 @@ the Moduline M2, the Moduline L5 and their modules.**
 
 - **Ready to place.** Every symbol has a description, manufacturer, manufacturer part number and a
   datasheet link, and every one that belongs to a GOcontroll footprint is linked to it.
-  The pins of all 205 linked symbols are checked against their footprint pads.
+  The pins of all 207 linked symbols are checked against their footprint pads.
 - **Organised by category.** Sixteen `GO_<category>` symbol libraries instead of one long list.
-- **Real 3D.** 280 STEP / WRL models, with connector housings and contacts in their own colours.
+- **Real 3D.** 281 STEP / WRL models, with connector housings and contacts in their own colours.
 - **Checked against the KiCad Library Conventions (KLC).** Pins on the 100 mil grid, KiCad 10
   native pin stacks, courtyards, footprint types, descriptions and keywords.
 - **Installs in one step.** One script sets the path variables and registers every library.
@@ -168,8 +168,8 @@ KiCost needs some help with KiCad projects, so the script prepares the BOM first
 
 | Folder | Contents | Path variable |
 |---|---|---|
-| [`symbols/`](symbols) | 16 symbol libraries `GO_<category>`, 326 symbols | `GOCONTROLL_SYMBOL_DIR` |
-| [`footprints/`](footprints) | Footprint library `GOcontroll.pretty`, 330 footprints | `GOCONTROLL_FOOTPRINT_DIR` |
+| [`symbols/`](symbols) | 16 symbol libraries `GO_<category>`, 334 symbols | `GOCONTROLL_SYMBOL_DIR` |
+| [`footprints/`](footprints) | Footprint library `GOcontroll.pretty`, 332 footprints | `GOCONTROLL_FOOTPRINT_DIR` |
 | [`3dmodels/`](3dmodels) | STEP / WRL models used by the footprints | `GOCONTROLL_3DMODEL_DIR` |
 | [`design_blocks/`](design_blocks) | Design block library `GOcontroll.kicad_blocks` | `GOCONTROLL_DESIGN_BLOCK_DIR` |
 | [`template/`](template) | Drawing sheet `GOcontroll.kicad_wks` | `GOCONTROLL_TEMPLATE_DIR` |
@@ -190,10 +190,10 @@ KiCost needs some help with KiCad projects, so the script prepares the BOM first
 | Library | Symbols | Contents |
 |---|---:|---|
 | `GO_Audio` | 3 | Audio amplifiers, speaker |
-| `GO_Capacitors` | 48 | Capacitors, supercapacitors |
+| `GO_Capacitors` | 49 | Capacitors, supercapacitors |
 | `GO_Connectors` | 55 | Connectors, SIM holder, Tag-Connect, EMC spring contact |
 | `GO_Crystals` | 3 | Crystals and oscillators |
-| `GO_Diodes` | 9 | TVS and ESD protection diodes |
+| `GO_Diodes` | 12 | TVS, ESD protection, Schottky and Zener diodes |
 | `GO_Drivers` | 5 | LED drivers, motor driver, gate driver |
 | `GO_Inductors` | 10 | Inductors and ferrite beads |
 | `GO_Interface` | 19 | CAN, USB hubs, Ethernet PHY, display bridges, level translators, isolators |
@@ -204,7 +204,7 @@ KiCost needs some help with KiCad projects, so the script prepares the BOM first
 | `GO_Resistors` | 69 | Resistors and resistor networks |
 | `GO_Sensors` | 7 | IMU, temperature sensor, current monitors, ADCs |
 | `GO_Transformers` | 44 | Transformers |
-| `GO_Transistors` | 2 | MOSFETs |
+| `GO_Transistors` | 6 | MOSFETs and bipolar transistors |
 
 All footprints live in the single `GOcontroll` footprint library.
 

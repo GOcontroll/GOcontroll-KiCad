@@ -1,0 +1,308 @@
+(footprint "PowerPAK_8x8L_BWL_Single"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Vishay PowerPAK 8x8L BWL, single MOSFET, 8 x 7.9 mm body, 2 mm lead pitch: pad 1 gate, pads 2-4 source, pad 5 drain tab. Land pattern per Vishay doc 92535 (https://www.vishay.com/docs/92535/padpattern_powerpak_8x8l_bwl.pdf), package per SQJQ161EL datasheet (https://www.vishay.com/docs/61500/sqjq161el.pdf)")
+	(tags "PowerPAK 8x8L BWL MOSFET SQJQ161EL")
+	(property "Reference" "REF**"
+		(at 0 -5.395 0)
+		(layer "F.SilkS")
+		(uuid "aa6088e3-ce65-5182-9515-d7bb8c3292e6")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PowerPAK_8x8L_BWL_Single"
+		(at 0 5.595 0)
+		(layer "F.Fab")
+		(uuid "b3a31410-5cc7-53d8-aa4c-a93a1c773657")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.vishay.com/docs/92535/padpattern_powerpak_8x8l_bwl.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6111a403-b6f9-5d30-8d75-f9845135f898")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Vishay PowerPAK 8x8L BWL single MOSFET, 8 x 7.9 mm body, 2 mm lead pitch"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63141f16-4987-51e3-a548-1e533902f4fd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "5" smd rect
+		(at -2.175 -4.045)
+		(size 4.05 0.7)
+		(layers "F.Cu" "F.Mask")
+		(uuid "bc573875-710a-53aa-a81d-6342168fd46f")
+	)
+	(pad "5" smd rect
+		(at -1.4555 -3.35)
+		(size 2.611 0.69)
+		(layers "F.Cu" "F.Mask")
+		(uuid "8daa5124-620b-5cab-bb30-edabb4229472")
+	)
+	(pad "5" smd rect
+		(at 2.175 -4.045)
+		(size 4.05 0.7)
+		(layers "F.Cu" "F.Mask")
+		(uuid "30af2e5a-6a00-539d-a082-ee70edf2a234")
+	)
+	(pad "5" smd rect
+		(at 1.4555 -3.35)
+		(size 2.611 0.69)
+		(layers "F.Cu" "F.Mask")
+		(uuid "291ac485-e348-5e32-b255-d69c38b7e24e")
+	)
+	(pad "5" smd rect
+		(at 0 -1.08)
+		(size 6.82 3.85)
+		(layers "F.Cu" "F.Mask")
+		(uuid "b1fff1d5-1343-5dc5-956a-9299eeaf4226")
+	)
+	(pad "" smd rect
+		(at -2.175 -4.045)
+		(size 4.05 0.7)
+		(layers "F.Paste")
+		(uuid "7d58e1e1-92b2-55fa-9eb7-14beac68f5ad")
+	)
+	(pad "" smd rect
+		(at -1.4555 -3.35)
+		(size 2.611 0.69)
+		(layers "F.Paste")
+		(uuid "59a8c20c-3163-5ff2-87dd-49e52505c6f3")
+	)
+	(pad "" smd rect
+		(at 2.175 -4.045)
+		(size 4.05 0.7)
+		(layers "F.Paste")
+		(uuid "592d8d79-2480-5fa0-bfd7-9e6d7bf35b2b")
+	)
+	(pad "" smd rect
+		(at 1.4555 -3.35)
+		(size 2.611 0.69)
+		(layers "F.Paste")
+		(uuid "8aead165-d94d-54c2-8feb-5f5b1a5dcaaa")
+	)
+	(pad "" smd rect
+		(at -1.805 -2.1425)
+		(size 2.81 1.325)
+		(layers "F.Paste")
+		(uuid "64527751-fa36-5a65-80a8-c6f5f1fcadfe")
+	)
+	(pad "" smd rect
+		(at -1.805 -0.0175)
+		(size 2.81 1.325)
+		(layers "F.Paste")
+		(uuid "8799e35b-9f1d-59d8-ad79-9b5200751c85")
+	)
+	(pad "" smd rect
+		(at 1.805 -2.1425)
+		(size 2.81 1.325)
+		(layers "F.Paste")
+		(uuid "57bccd2d-a45e-5843-b86c-472089a8204f")
+	)
+	(pad "" smd rect
+		(at 1.805 -0.0175)
+		(size 2.81 1.325)
+		(layers "F.Paste")
+		(uuid "043324a4-48d0-50cd-a424-9e733a0572a1")
+	)
+	(pad "1" smd roundrect
+		(at -3 3.745)
+		(size 1.28 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "6fa14031-bc6e-5be4-a366-633cc0338e70")
+	)
+	(pad "2" smd roundrect
+		(at -1 3.745)
+		(size 1.28 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "78c13113-9511-57b8-aeaa-af39e8382ade")
+	)
+	(pad "3" smd roundrect
+		(at 1 3.745)
+		(size 1.28 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "362b6ac0-845c-533b-ac13-f8c198fe1f5d")
+	)
+	(pad "4" smd roundrect
+		(at 3 3.745)
+		(size 1.28 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "8bb3f17a-980c-5142-85a3-e1f53a56d1c0")
+	)
+	(fp_poly
+		(pts
+			(xy -2.95 -3.52) (xy 3.95 -3.52) (xy 3.95 2.7) (xy -3.95 2.7) (xy -3.95 -2.52)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c20239e3-b7a7-5b51-af8f-6310c2e27f44")
+	)
+	(fp_poly
+		(pts
+			(xy -3.5 2.7) (xy -2.5 2.7) (xy -2.5 4.205) (xy -3.5 4.205)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7af131cb-f8cc-580f-b7ee-b53b786f5799")
+	)
+	(fp_poly
+		(pts
+			(xy -1.5 2.7) (xy -0.5 2.7) (xy -0.5 4.205) (xy -1.5 4.205)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9fa7349a-eed6-51d0-9503-a998eb67a489")
+	)
+	(fp_poly
+		(pts
+			(xy 0.5 2.7) (xy 1.5 2.7) (xy 1.5 4.205) (xy 0.5 4.205)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "fb5885fa-1a52-5c27-aa8e-2b32e70a4ae3")
+	)
+	(fp_poly
+		(pts
+			(xy 2.5 2.7) (xy 3.5 2.7) (xy 3.5 4.205) (xy 2.5 4.205)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b4cfce79-14d3-5501-a6a7-6adeb807f523")
+	)
+	(fp_line
+		(start -4.07 -3.345)
+		(end -4.07 2.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "87e665b9-2afc-5d33-a9a8-74cde79f5820")
+	)
+	(fp_line
+		(start 4.07 -3.345)
+		(end 4.07 2.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0da40f36-5d7f-5cb0-81f6-f74a7b3b1186")
+	)
+	(fp_line
+		(start -4.07 2.7)
+		(end -3.89 2.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2488a2c0-cdad-53fc-a2f5-5ad6488bb944")
+	)
+	(fp_line
+		(start 4.07 2.7)
+		(end 3.89 2.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5bdfbdfc-8b4e-5d26-a1dc-d38f833f8a3d")
+	)
+	(fp_circle
+		(center -4.42 3.745)
+		(end -4.27 3.745)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "d7908e7b-b0e5-5585-9336-a06dce47b1d8")
+	)
+	(fp_poly
+		(pts
+			(xy -4.45 -4.645) (xy 4.45 -4.645) (xy 4.45 -3.445) (xy 4.2 -3.445) (xy 4.2 2.95) (xy 3.89 2.95) (xy 3.89 4.645) (xy -3.89 4.645) (xy -3.89 2.95) (xy -4.2 2.95) (xy -4.2 -3.445) (xy -4.45 -3.445)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a36ccced-9cd1-56fb-96ee-36538b658af3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.395 0)
+		(layer "F.Fab")
+		(uuid "96191804-eb70-5469-8bb0-fa056b1baec9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${GOCONTROLL_3DMODEL_DIR}/PowerPAK_8x8L_BWL_Single.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
